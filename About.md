@@ -3,7 +3,9 @@ Ercinee is Brendan DeLeeuw's and Daniel Frentzel's final project for Embedded Sy
 
 ## Pictures
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" width="30%" />
+<a href="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" target="_blank">
+ <img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" width="30%" />
+</a>
 &emsp;
 <img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120307546_HDR.jpg" width="30%" />
 &emsp;
