@@ -3,20 +3,18 @@ Ercinee is Brendan DeLeeuw's and Daniel Frentzel's final project for Embedded Sy
 
 ## Pictures
 &emsp;
-<a href="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" target="_blank">
- <img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" width="30%" />
-</a>
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120235863_HDR.jpg)
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120307546_HDR.jpg" width="30%" />
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120244264_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120244264_HDR.jpg)
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120252016_HDR.jpg" width="30%" />
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120252016_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120252016_HDR.jpg)
 <br />
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120259455_HDR.jpg" width="30%" />
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120259455_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120259455_HDR.jpg)
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120244264_HDR.jpg" width="30%" />
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120307546_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120307546_HDR.jpg)
 &emsp;
-<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120313678_HDR.jpg" width="30%" />
+[<img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120313678_HDR.jpg" width="30%" />](https://github.com/MystiriodisLykos/Ercinee/blob/master/Pictures/IMG_20180608_120313678_HDR.jpg)
 
 ## Quick Navigation
 &emsp;&emsp;&emsp;
