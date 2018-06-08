@@ -1,4 +1,5 @@
 # Ercinee Wiki Home
+## Quick Navigation
 &emsp;&emsp;&emsp;
 [About](About) 
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
