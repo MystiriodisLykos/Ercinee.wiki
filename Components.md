@@ -10,6 +10,10 @@ The default state of this schematic is to have every row input on ground and eve
 
 <p align="center"><img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Schematics/LED_Grid_Small.png" width="60%" /></p>
 
+We then had to figure out how to put this schematic onto a breadboard or in our specific case two breadboards. There are many ways to do this but the way we did it shown below. I think it is pretty efficient and keeps the LEDs very close together when all wired up.
+
+<p align="center"><img src="https://github.com/MystiriodisLykos/Ercinee/blob/master/Breadboard%20diagrams/Display.png" width="60%" /></p>
+
 ## Quick Navigation
 &emsp;&emsp;&emsp;
 [Home](Home) 
